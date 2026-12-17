@@ -13,18 +13,18 @@
 
 class Options
 {
-	uint16_t     port = 7000;
-	std::string  remote_server;
-	std::string  can;
+	std::uint16_t  port = 7000;
+	std::string    remote_server;
+	std::string    can;
 
 public:
 	Options() = delete;
 	explicit Options(int argc, char * argv[]);
 
-	const char * getCanDevice() const;
-	uint16_t     getPort() const;
-	const char * getRemoteServer() const;
-	bool         isRemoteServer() const;
+	const char  *  getCanDevice() const;
+	std::uint16_t  getPort() const;
+	const char  *  getRemoteServer() const;
+	bool           isRemoteServer() const;
 };
 
 #endif // OPTIONS_H

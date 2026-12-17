@@ -16,7 +16,7 @@ class TcpServer : public TcpSocket,  public ProxyIo
 	int client_fd = -1;
 
 public:
-	explicit TcpServer(const uint16_t port = 7000);
+	explicit TcpServer(const std::uint16_t port = 7000);
 	virtual ~TcpServer();
 
 	void acceptClient();

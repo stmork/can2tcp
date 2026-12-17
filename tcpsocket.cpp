@@ -9,7 +9,7 @@
 #include "exception.h"
 #include "tcpsocket.h"
 
-TcpSocket::TcpSocket(const in_addr_t ip4_addr, const uint16_t port)
+TcpSocket::TcpSocket(const in_addr_t ip4_addr, const std::uint16_t port)
 {
 	socket_handle = socket(AF_INET, SOCK_STREAM, 0);
 	if (socket_handle < 0)

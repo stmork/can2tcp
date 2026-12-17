@@ -37,7 +37,7 @@ Options::Options(int argc, char * argv[]) : can("vcan0")
 	}
 }
 
-uint16_t Options::getPort() const
+std::uint16_t Options::getPort() const
 {
 	return port;
 }

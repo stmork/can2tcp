@@ -10,7 +10,7 @@
 #include "exception.h"
 #include "tcpclient.h"
 
-TcpClient::TcpClient(const in_addr_t ip_addr, const uint16_t port) :
+TcpClient::TcpClient(const in_addr_t ip_addr, const std::uint16_t port) :
 	TcpSocket(ip_addr, port)
 {
 	if (connect(socket_handle, (sockaddr *) &addr, sizeof(addr)) < 0)

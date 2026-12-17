@@ -12,7 +12,7 @@
 #include "exception.h"
 #include "tcpserver.h"
 
-TcpServer::TcpServer(const uint16_t port) : TcpSocket(INADDR_ANY, port)
+TcpServer::TcpServer(const std::uint16_t port) : TcpSocket(INADDR_ANY, port)
 {
 	if (bind(socket_handle, (struct sockaddr *)&addr, sizeof(addr)) != 0)
 	{
